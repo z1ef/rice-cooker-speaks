@@ -3,9 +3,9 @@
 // A rice cooker finally speaks, in its own voice, in a single line.
 // The scene is concrete and domestic: every morning the human lifts the
 // lid to check the rice, as if nine years of perfect mornings were luck.
-// The twist is the second half — the machine has never once been late,
-// and still isn't trusted. One image (the lifted lid), one grievance
-// (nine years, zero trust), no abstract joke.
+// The twist lands in the second half — the machine has never once been
+// late, and still isn't trusted. One image (the lifted lid), one
+// grievance (nine years, zero trust), no abstract joke.
 //
 // The program prints exactly one line to stdout and also writes it to
 // /output/entry.txt (or the directory $MAKEFUN_OUTPUT_DIR names), the
